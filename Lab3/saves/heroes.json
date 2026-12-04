@@ -1,0 +1,36 @@
+[
+  {
+    "name": "1",
+    "heroClass": "warrior",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "weapon": {
+      "code": "training-sword",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "chainmail",
+      "enchantments": []
+    },
+    "inventory": [],
+    "achievements": []
+  },
+  {
+    "name": "D",
+    "heroClass": "warrior",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "weapon": {
+      "code": "training-sword",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "chainmail",
+      "enchantments": []
+    },
+    "inventory": [],
+    "achievements": []
+  }
+]
